@@ -12,3 +12,4 @@
 | 10 | [Closest to n and Divisible by m](./GeeksForGeeks/Basic/Closest%20to%20n%20and%20Divisible%20by%20m) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/closest-number5728/1) | Basic | 27 Nov 2026 | 07:28 pm |
 | 11 | [Solid Rectangle](./GeeksForGeeks/Basic/Solid%20Rectangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/solid-rectangle/1) | Basic | 27 Nov 2026 | 07:40 pm |
 | 12 | [Floyd's Triangle](./GeeksForGeeks/Basic/Floyd's%20Triangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/floyds-triangle1222/1) | Basic | 27 Nov 2026 | 07:45 pm |
+| 13 | [Print Hollow Rectangle](./GeeksForGeeks/Basic/Print%20Hollow%20Rectangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/hollow-rectangle-or-square/1) | Basic | 27 Nov 2026 | 07:52 pm |
