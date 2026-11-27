@@ -1,14 +1,14 @@
 {
-  "totalSolved": 6,
+  "totalSolved": 7,
   "currentStreak": 2,
   "maxStreak": 2,
   "lastSyncDate": "2026-11-27",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 0,
     "medium": 3,
     "hard": 0,
-    "basic": 3
+    "basic": 4
   },
   "syncedProblems": {
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
@@ -16,13 +16,15 @@
     "GeeksForGeeks_GCD_of_Two": true,
     "GeeksForGeeks_Largest_in_Array": true,
     "GeeksForGeeks_Min_and_Max_in_Array": true,
-    "GeeksForGeeks_Decision_Making": true
+    "GeeksForGeeks_Decision_Making": true,
+    "GeeksForGeeks_While_Loop": true
   },
   "activityHistory": {
     "2026-11-26": 5,
-    "2026-11-27": 1
+    "2026-11-27": 2
   },
   "todayProblems": [
-    "Decision Making"
+    "Decision Making",
+    "While Loop"
   ]
 }
