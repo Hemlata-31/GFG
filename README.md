@@ -7,3 +7,4 @@
 | 5 | [Min and Max in Array](./GeeksForGeeks/Medium/Min%20and%20Max%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Medium | 26 Nov 2026 | 03:43 pm |
 | 6 | [Decision Making](./GeeksForGeeks/Basic/Decision%20Making) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/decision-making/1) | Basic | 27 Nov 2026 | 07:08 pm |
 | 7 | [While Loop](./GeeksForGeeks/Basic/While%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/while-loop/1) | Basic | 27 Nov 2026 | 07:11 pm |
+| 8 | [Multiplication Table](./GeeksForGeeks/Easy/Multiplication%20Table) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/multiplication-table/1) | Easy | 27 Nov 2026 | 07:18 pm |
