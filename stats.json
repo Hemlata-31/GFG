@@ -1,14 +1,14 @@
 {
-  "totalSolved": 13,
+  "totalSolved": 14,
   "currentStreak": 2,
   "maxStreak": 2,
   "lastSyncDate": "2026-11-27",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
     "easy": 2,
     "medium": 3,
     "hard": 0,
-    "basic": 8
+    "basic": 9
   },
   "syncedProblems": {
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
@@ -23,11 +23,12 @@
     "GeeksForGeeks_Closest_to_n_and_Divisible_by_m": true,
     "GeeksForGeeks_Solid_Rectangle": true,
     "GeeksForGeeks_Floyd's_Triangle": true,
-    "GeeksForGeeks_Print_Hollow_Rectangle": true
+    "GeeksForGeeks_Print_Hollow_Rectangle": true,
+    "GeeksForGeeks_Pyramid_Pattern": true
   },
   "activityHistory": {
     "2026-11-26": 5,
-    "2026-11-27": 8
+    "2026-11-27": 9
   },
   "todayProblems": [
     "Decision Making",
@@ -37,6 +38,7 @@
     "Closest to n and Divisible by m",
     "Solid Rectangle",
     "Floyd's Triangle",
-    "Print Hollow Rectangle"
+    "Print Hollow Rectangle",
+    "Pyramid Pattern"
   ]
 }
