@@ -5,3 +5,4 @@
 | 3 | [GCD of Two](./GeeksForGeeks/Basic/GCD%20of%20Two) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | Basic | 26 Nov 2026 | 03:34 pm |
 | 4 | [Largest in Array](./GeeksForGeeks/Basic/Largest%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1) | Basic | 26 Nov 2026 | 03:36 pm |
 | 5 | [Min and Max in Array](./GeeksForGeeks/Medium/Min%20and%20Max%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1) | Medium | 26 Nov 2026 | 03:43 pm |
+| 6 | [Decision Making](./GeeksForGeeks/Basic/Decision%20Making) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/decision-making/1) | Basic | 27 Nov 2026 | 07:08 pm |
