@@ -1,14 +1,14 @@
 {
-  "totalSolved": 11,
+  "totalSolved": 12,
   "currentStreak": 2,
   "maxStreak": 2,
   "lastSyncDate": "2026-11-27",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
     "easy": 2,
     "medium": 3,
     "hard": 0,
-    "basic": 6
+    "basic": 7
   },
   "syncedProblems": {
     "GeeksForGeeks_Sum_of_Natural_Numbers": true,
@@ -21,11 +21,12 @@
     "GeeksForGeeks_Multiplication_Table": true,
     "GeeksForGeeks_Odd_or_Even": true,
     "GeeksForGeeks_Closest_to_n_and_Divisible_by_m": true,
-    "GeeksForGeeks_Solid_Rectangle": true
+    "GeeksForGeeks_Solid_Rectangle": true,
+    "GeeksForGeeks_Floyd's_Triangle": true
   },
   "activityHistory": {
     "2026-11-26": 5,
-    "2026-11-27": 6
+    "2026-11-27": 7
   },
   "todayProblems": [
     "Decision Making",
@@ -33,6 +34,7 @@
     "Multiplication Table",
     "Odd or Even",
     "Closest to n and Divisible by m",
-    "Solid Rectangle"
+    "Solid Rectangle",
+    "Floyd's Triangle"
   ]
 }
