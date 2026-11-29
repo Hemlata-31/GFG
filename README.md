@@ -20,3 +20,4 @@
 | 18 | [Trailing Zeroes in Factorial](./GeeksForGeeks/Medium/Trailing%20Zeroes%20in%20Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/trailing-zeroes-in-factorial5134/1) | Medium | 29 Nov 2026 | 12:15 pm |
 | 19 | [Palindrome Number](./GeeksForGeeks/Medium/Palindrome%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome0746/1) | Medium | 29 Nov 2026 | 12:20 pm |
 | 20 | [Check Sorted Array](./GeeksForGeeks/Easy/Check%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) | Easy | 29 Nov 2026 | 12:26 pm |
+| 21 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 29 Nov 2026 | 12:31 pm |
