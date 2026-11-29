@@ -17,3 +17,4 @@
 | 15 | [Count Digits in Number](./GeeksForGeeks/Easy/Count%20Digits%20in%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | Easy | 27 Nov 2026 | 08:17 pm |
 | 16 | [Prime Number](./GeeksForGeeks/Easy/Prime%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/prime-number2314/1) | Easy | 29 Nov 2026 | 11:53 am |
 | 17 | [Armstrong Numbers](./GeeksForGeeks/Easy/Armstrong%20Numbers) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1) | Easy | 29 Nov 2026 | 12:09 pm |
+| 18 | [Trailing Zeroes in Factorial](./GeeksForGeeks/Medium/Trailing%20Zeroes%20in%20Factorial) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/trailing-zeroes-in-factorial5134/1) | Medium | 29 Nov 2026 | 12:15 pm |

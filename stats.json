@@ -1,12 +1,12 @@
 {
-  "totalSolved": 17,
+  "totalSolved": 18,
   "currentStreak": 1,
   "maxStreak": 2,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 5,
-    "medium": 3,
+    "medium": 4,
     "hard": 0,
     "basic": 9
   },
@@ -27,15 +27,17 @@
     "GeeksForGeeks_Pyramid_Pattern": true,
     "GeeksForGeeks_Count_Digits_in_Number": true,
     "GeeksForGeeks_Prime_Number": true,
-    "GeeksForGeeks_Armstrong_Numbers": true
+    "GeeksForGeeks_Armstrong_Numbers": true,
+    "GeeksForGeeks_Trailing_Zeroes_in_Factorial": true
   },
   "activityHistory": {
     "2026-11-26": 5,
     "2026-11-27": 10,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "todayProblems": [
     "Prime Number",
-    "Armstrong Numbers"
+    "Armstrong Numbers",
+    "Trailing Zeroes in Factorial"
   ]
 }
