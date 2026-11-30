@@ -1,11 +1,11 @@
 {
-  "totalSolved": 23,
+  "totalSolved": 24,
   "currentStreak": 2,
   "maxStreak": 2,
   "lastSyncDate": "2026-11-30",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 7,
+    "easy": 8,
     "medium": 7,
     "hard": 0,
     "basic": 9
@@ -33,16 +33,18 @@
     "GeeksForGeeks_Check_Sorted_Array": true,
     "GeeksForGeeks_Reverse_Array": true,
     "GeeksForGeeks_Reverse_Array_in_Groups": true,
-    "GeeksForGeeks_Rotate_Array": true
+    "GeeksForGeeks_Rotate_Array": true,
+    "GeeksForGeeks_Array_Leaders": true
   },
   "activityHistory": {
     "2026-11-26": 5,
     "2026-11-27": 10,
     "2026-11-29": 6,
-    "2026-11-30": 2
+    "2026-11-30": 3
   },
   "todayProblems": [
     "Reverse Array in Groups",
-    "Rotate Array"
+    "Rotate Array",
+    "Array Leaders"
   ]
 }
