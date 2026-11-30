@@ -22,3 +22,4 @@
 | 20 | [Check Sorted Array](./GeeksForGeeks/Easy/Check%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) | Easy | 29 Nov 2026 | 12:26 pm |
 | 21 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 29 Nov 2026 | 12:31 pm |
 | 22 | [Reverse Array in Groups](./GeeksForGeeks/Medium/Reverse%20Array%20in%20Groups) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-array-in-groups0255/1) | Medium | 30 Nov 2026 | 02:32 pm |
+| 23 | [Rotate Array](./GeeksForGeeks/Medium/Rotate%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Medium | 30 Nov 2026 | 02:38 pm |
