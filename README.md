@@ -21,3 +21,4 @@
 | 19 | [Palindrome Number](./GeeksForGeeks/Medium/Palindrome%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome0746/1) | Medium | 29 Nov 2026 | 12:20 pm |
 | 20 | [Check Sorted Array](./GeeksForGeeks/Easy/Check%20Sorted%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1) | Easy | 29 Nov 2026 | 12:26 pm |
 | 21 | [Reverse Array](./GeeksForGeeks/Easy/Reverse%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-an-array/1) | Easy | 29 Nov 2026 | 12:31 pm |
+| 22 | [Reverse Array in Groups](./GeeksForGeeks/Medium/Reverse%20Array%20in%20Groups) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-array-in-groups0255/1) | Medium | 30 Nov 2026 | 02:32 pm |
