@@ -24,3 +24,4 @@
 | 22 | [Reverse Array in Groups](./GeeksForGeeks/Medium/Reverse%20Array%20in%20Groups) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-array-in-groups0255/1) | Medium | 30 Nov 2026 | 02:32 pm |
 | 23 | [Rotate Array](./GeeksForGeeks/Medium/Rotate%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rotate-array-by-n-elements-1587115621/1) | Medium | 30 Nov 2026 | 02:38 pm |
 | 24 | [Array Leaders](./GeeksForGeeks/Easy/Array%20Leaders) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1) | Easy | 30 Nov 2026 | 02:40 pm |
+| 25 | [Stock Buy and Sell – Max one Transaction Allowed](./GeeksForGeeks/Easy/Stock%20Buy%20and%20Sell%20%E2%80%93%20Max%20one%20Transaction%20Allowed) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/buy-stock-2/1?source=dsa-step-by-step-learning) | Easy | 08 Dec 2026 | 01:17 pm |
